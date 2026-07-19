@@ -1,0 +1,40 @@
+=== Report Start ===
+[36mroot:[0m
+  file.txt: [32m1 lines[0m
+root: [32m1 lines[0m
+!Total matching lines: [32m1[0m
+=== Report End ===
+
+
+	=== Report Start ===
+
+	
+file.txt:
+
+	  [32mbar[0m
+
+	  [32mfoo bar[0m
+
+	!Total matching lines: [32m2[0m
+
+	=== Report End ===
+
+	
+
+=== Report Start ===
+
+file.txt: [32m2 lines[0m
+
+!Total matching lines: [32m2[0m
+
+=== Report End ===
+
+
+=== Report Start ===
+[36mroot:[0m
+  file1.txt: [32m1 lines[0m
+  file2.txt: 0 lines
+root: [32m1 lines[0m
+!Total matching lines: [32m1[0m
+=== Report End ===
+

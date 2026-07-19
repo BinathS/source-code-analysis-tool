@@ -1,0 +1,928 @@
+Sep 08, 2025 6:19:10 PM edu.curtin.app.App <init>
+INFO: Initializing project scan for directory: .
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Starting to build project tree from root: .
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: .
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./logging.properties
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 14 lines from file: ./logging.properties
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: logging.properties
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./.DS_Store
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 14 lines from file: ./.DS_Store
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: .DS_Store
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./README.md
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 57 lines from file: ./README.md
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: README.md
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./gradle
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./gradle/wrapper
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./gradle/wrapper/gradle-wrapper.jar
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 315 lines from file: ./gradle/wrapper/gradle-wrapper.jar
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: gradle-wrapper.jar
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./gradle/wrapper/gradle-wrapper.properties
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 7 lines from file: ./gradle/wrapper/gradle-wrapper.properties
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: gradle-wrapper.properties
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: wrapper
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: gradle
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./gradlew
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 249 lines from file: ./gradlew
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: gradlew
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./oose-pmd-rules.xml
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 222 lines from file: ./oose-pmd-rules.xml
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: oose-pmd-rules.xml
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build.gradle
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 44 lines from file: ./build.gradle
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: build.gradle
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./.gradle
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./.gradle/file-system.probe
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 1 lines from file: ./.gradle/file-system.probe
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: file-system.probe
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./.gradle/vcs-1
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./.gradle/vcs-1/gc.properties
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 0 lines from file: ./.gradle/vcs-1/gc.properties
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: gc.properties
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: vcs-1
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./.gradle/8.9
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./.gradle/8.9/expanded
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: expanded
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./.gradle/8.9/executionHistory
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./.gradle/8.9/executionHistory/executionHistory.lock
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 1 lines from file: ./.gradle/8.9/executionHistory/executionHistory.lock
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: executionHistory.lock
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./.gradle/8.9/executionHistory/executionHistory.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 281 lines from file: ./.gradle/8.9/executionHistory/executionHistory.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: executionHistory.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: executionHistory
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./.gradle/8.9/gc.properties
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 0 lines from file: ./.gradle/8.9/gc.properties
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: gc.properties
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./.gradle/8.9/fileChanges
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./.gradle/8.9/fileChanges/last-build.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 1 lines from file: ./.gradle/8.9/fileChanges/last-build.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: last-build.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: fileChanges
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./.gradle/8.9/dependencies-accessors
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./.gradle/8.9/dependencies-accessors/gc.properties
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 0 lines from file: ./.gradle/8.9/dependencies-accessors/gc.properties
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: gc.properties
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: dependencies-accessors
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./.gradle/8.9/checksums
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./.gradle/8.9/checksums/checksums.lock
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 1 lines from file: ./.gradle/8.9/checksums/checksums.lock
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: checksums.lock
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: checksums
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./.gradle/8.9/vcsMetadata
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: vcsMetadata
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./.gradle/8.9/fileHashes
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./.gradle/8.9/fileHashes/fileHashes.lock
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 1 lines from file: ./.gradle/8.9/fileHashes/fileHashes.lock
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: fileHashes.lock
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./.gradle/8.9/fileHashes/fileHashes.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 67 lines from file: ./.gradle/8.9/fileHashes/fileHashes.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: fileHashes.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./.gradle/8.9/fileHashes/resourceHashesCache.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 55 lines from file: ./.gradle/8.9/fileHashes/resourceHashesCache.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: resourceHashesCache.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: fileHashes
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: 8.9
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./.gradle/buildOutputCleanup
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./.gradle/buildOutputCleanup/cache.properties
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 2 lines from file: ./.gradle/buildOutputCleanup/cache.properties
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: cache.properties
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./.gradle/buildOutputCleanup/outputFiles.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 8 lines from file: ./.gradle/buildOutputCleanup/outputFiles.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: outputFiles.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./.gradle/buildOutputCleanup/buildOutputCleanup.lock
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 1 lines from file: ./.gradle/buildOutputCleanup/buildOutputCleanup.lock
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: buildOutputCleanup.lock
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: buildOutputCleanup
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./.gradle/nb-cache
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./.gradle/nb-cache/base_java_project-1132433616
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./.gradle/nb-cache/base_java_project-1132433616/project-info.ser
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 286 lines from file: ./.gradle/nb-cache/base_java_project-1132433616/project-info.ser
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: project-info.ser
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: base_java_project-1132433616
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./.gradle/nb-cache/base_java_project-398865686
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./.gradle/nb-cache/base_java_project-398865686/project-info.ser
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 301 lines from file: ./.gradle/nb-cache/base_java_project-398865686/project-info.ser
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: project-info.ser
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: base_java_project-398865686
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./.gradle/nb-cache/subprojects.ser
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 3 lines from file: ./.gradle/nb-cache/subprojects.ser
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: subprojects.ser
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./.gradle/nb-cache/trust
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./.gradle/nb-cache/trust/7466E9B2FF8A6CCDC58E6CCEA6871A1CAD0F4F127B91DCE014A8E523ABD2B6C8
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 1 lines from file: ./.gradle/nb-cache/trust/7466E9B2FF8A6CCDC58E6CCEA6871A1CAD0F4F127B91DCE014A8E523ABD2B6C8
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: 7466E9B2FF8A6CCDC58E6CCEA6871A1CAD0F4F127B91DCE014A8E523ABD2B6C8
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./.gradle/nb-cache/trust/93DD7DB82261DF3AE8AF7F44CB25C3444F63490A766BA02FB98FE7904E1ABC39
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 1 lines from file: ./.gradle/nb-cache/trust/93DD7DB82261DF3AE8AF7F44CB25C3444F63490A766BA02FB98FE7904E1ABC39
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: 93DD7DB82261DF3AE8AF7F44CB25C3444F63490A766BA02FB98FE7904E1ABC39
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: trust
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: nb-cache
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: .gradle
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./app0.log.lck
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 0 lines from file: ./app0.log.lck
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: app0.log.lck
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./gradle.properties
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 1 lines from file: ./gradle.properties
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: gradle.properties
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/generated
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/generated/sources
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/generated/sources/headers
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/generated/sources/headers/java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/generated/sources/headers/java/test
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: test
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/generated/sources/headers/java/main
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: main
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: headers
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/generated/sources/annotationProcessor
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/generated/sources/annotationProcessor/java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/generated/sources/annotationProcessor/java/test
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: test
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/generated/sources/annotationProcessor/java/main
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: main
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: annotationProcessor
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: sources
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: generated
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/classes
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/classes/java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/classes/java/test
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/classes/java/test/edu
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/classes/java/test/edu/curtin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/classes/java/test/edu/curtin/app
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/classes/java/test/edu/curtin/app/AppFormExceptionTest.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 22 lines from file: ./build/classes/java/test/edu/curtin/app/AppFormExceptionTest.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: AppFormExceptionTest.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/classes/java/test/edu/curtin/app/CriteriaSetTest.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 18 lines from file: ./build/classes/java/test/edu/curtin/app/CriteriaSetTest.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: CriteriaSetTest.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/classes/java/test/edu/curtin/app/OutputStrategyTest.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 18 lines from file: ./build/classes/java/test/edu/curtin/app/OutputStrategyTest.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: OutputStrategyTest.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/classes/java/test/edu/curtin/app/ProjectNodeTest.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 24 lines from file: ./build/classes/java/test/edu/curtin/app/ProjectNodeTest.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: ProjectNodeTest.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/classes/java/test/edu/curtin/app/IntegrationTest.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 17 lines from file: ./build/classes/java/test/edu/curtin/app/IntegrationTest.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: IntegrationTest.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: app
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: curtin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: edu
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: test
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/classes/java/main
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/classes/java/main/edu
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/classes/java/main/edu/curtin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/classes/java/main/edu/curtin/app
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/classes/java/main/edu/curtin/app/DirectoryNode.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 15 lines from file: ./build/classes/java/main/edu/curtin/app/DirectoryNode.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: DirectoryNode.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/classes/java/main/edu/curtin/app/OutputStrategy.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 6 lines from file: ./build/classes/java/main/edu/curtin/app/OutputStrategy.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: OutputStrategy.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/classes/java/main/edu/curtin/app/MenuHandler.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 27 lines from file: ./build/classes/java/main/edu/curtin/app/MenuHandler.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: MenuHandler.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/classes/java/main/edu/curtin/app/ProjectNode.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 5 lines from file: ./build/classes/java/main/edu/curtin/app/ProjectNode.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: ProjectNode.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/classes/java/main/edu/curtin/app/LinePrintStrategy.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 35 lines from file: ./build/classes/java/main/edu/curtin/app/LinePrintStrategy.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: LinePrintStrategy.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/classes/java/main/edu/curtin/app/CustomApp.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 7 lines from file: ./build/classes/java/main/edu/curtin/app/CustomApp.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: CustomApp.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/classes/java/main/edu/curtin/app/Criterion$Mode.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 17 lines from file: ./build/classes/java/main/edu/curtin/app/Criterion$Mode.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: Criterion$Mode.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/classes/java/main/edu/curtin/app/Criterion$Type.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 22 lines from file: ./build/classes/java/main/edu/curtin/app/Criterion$Type.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: Criterion$Type.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/classes/java/main/edu/curtin/app/LineCountStrategy.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 44 lines from file: ./build/classes/java/main/edu/curtin/app/LineCountStrategy.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: LineCountStrategy.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/classes/java/main/edu/curtin/app/Criterion.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 24 lines from file: ./build/classes/java/main/edu/curtin/app/Criterion.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: Criterion.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/classes/java/main/edu/curtin/app/OutputController.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 17 lines from file: ./build/classes/java/main/edu/curtin/app/OutputController.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: OutputController.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/classes/java/main/edu/curtin/app/AppFormException.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 10 lines from file: ./build/classes/java/main/edu/curtin/app/AppFormException.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: AppFormException.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/classes/java/main/edu/curtin/app/ProjectNodeFactory.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 86 lines from file: ./build/classes/java/main/edu/curtin/app/ProjectNodeFactory.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: ProjectNodeFactory.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/classes/java/main/edu/curtin/app/App.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 80 lines from file: ./build/classes/java/main/edu/curtin/app/App.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: App.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/classes/java/main/edu/curtin/app/FileNode.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 16 lines from file: ./build/classes/java/main/edu/curtin/app/FileNode.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: FileNode.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/classes/java/main/edu/curtin/app/CriteriaSet.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 18 lines from file: ./build/classes/java/main/edu/curtin/app/CriteriaSet.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: CriteriaSet.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/classes/java/main/edu/curtin/app/CriteriaManager.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 27 lines from file: ./build/classes/java/main/edu/curtin/app/CriteriaManager.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: CriteriaManager.class
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: app
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: curtin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: edu
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: main
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: classes
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/libs
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/libs/myapp.jar
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 127 lines from file: ./build/libs/myapp.jar
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: myapp.jar
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: libs
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/scripts
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/scripts/myapp.bat
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 94 lines from file: ./build/scripts/myapp.bat
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: myapp.bat
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/scripts/myapp
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 251 lines from file: ./build/scripts/myapp
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: myapp
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: scripts
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/test-results
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/test-results/test
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/test-results/test/TEST-edu.curtin.app.OutputStrategyTest.xml
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 20 lines from file: ./build/test-results/test/TEST-edu.curtin.app.OutputStrategyTest.xml
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: TEST-edu.curtin.app.OutputStrategyTest.xml
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/test-results/test/TEST-edu.curtin.app.AppFormExceptionTest.xml
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 9 lines from file: ./build/test-results/test/TEST-edu.curtin.app.AppFormExceptionTest.xml
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: TEST-edu.curtin.app.AppFormExceptionTest.xml
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/test-results/test/TEST-edu.curtin.app.CriteriaSetTest.xml
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 7 lines from file: ./build/test-results/test/TEST-edu.curtin.app.CriteriaSetTest.xml
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: TEST-edu.curtin.app.CriteriaSetTest.xml
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/test-results/test/TEST-edu.curtin.app.ProjectNodeTest.xml
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 17 lines from file: ./build/test-results/test/TEST-edu.curtin.app.ProjectNodeTest.xml
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: TEST-edu.curtin.app.ProjectNodeTest.xml
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/test-results/test/binary
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/test-results/test/binary/results.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 3 lines from file: ./build/test-results/test/binary/results.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: results.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/test-results/test/binary/output.bin.idx
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 3 lines from file: ./build/test-results/test/binary/output.bin.idx
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: output.bin.idx
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/test-results/test/binary/output.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 48 lines from file: ./build/test-results/test/binary/output.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: output.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: binary
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/test-results/test/TEST-edu.curtin.app.IntegrationTest.xml
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 14 lines from file: ./build/test-results/test/TEST-edu.curtin.app.IntegrationTest.xml
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: TEST-edu.curtin.app.IntegrationTest.xml
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: test
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: test-results
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/tmp
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/tmp/pmdTest
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/tmp/pmdTest/incremental.cache
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 1 lines from file: ./build/tmp/pmdTest/incremental.cache
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: incremental.cache
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: pmdTest
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/tmp/test
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: test
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/tmp/jar
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/tmp/jar/MANIFEST.MF
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 2 lines from file: ./build/tmp/jar/MANIFEST.MF
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: MANIFEST.MF
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: jar
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/tmp/compileJava
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/tmp/compileJava/previous-compilation-data.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 12 lines from file: ./build/tmp/compileJava/previous-compilation-data.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: previous-compilation-data.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: compileJava
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/tmp/compileTestJava
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/tmp/compileTestJava/previous-compilation-data.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 20 lines from file: ./build/tmp/compileTestJava/previous-compilation-data.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: previous-compilation-data.bin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: compileTestJava
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/tmp/pmdMain
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/tmp/pmdMain/incremental.cache
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 1 lines from file: ./build/tmp/pmdMain/incremental.cache
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: incremental.cache
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: pmdMain
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: tmp
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/distributions
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/distributions/myapp.zip
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 162 lines from file: ./build/distributions/myapp.zip
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: myapp.zip
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/distributions/myapp.tar
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 472 lines from file: ./build/distributions/myapp.tar
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: myapp.tar
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: distributions
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/reports
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/reports/tests
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/reports/tests/test
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/reports/tests/test/index.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 173 lines from file: ./build/reports/tests/test/index.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: index.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/reports/tests/test/css
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/reports/tests/test/css/base-style.css
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 179 lines from file: ./build/reports/tests/test/css/base-style.css
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: base-style.css
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/reports/tests/test/css/style.css
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 84 lines from file: ./build/reports/tests/test/css/style.css
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: style.css
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: css
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/reports/tests/test/classes
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/reports/tests/test/classes/edu.curtin.app.ProjectNodeTest.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 123 lines from file: ./build/reports/tests/test/classes/edu.curtin.app.ProjectNodeTest.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: edu.curtin.app.ProjectNodeTest.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/reports/tests/test/classes/edu.curtin.app.AppFormExceptionTest.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 106 lines from file: ./build/reports/tests/test/classes/edu.curtin.app.AppFormExceptionTest.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: edu.curtin.app.AppFormExceptionTest.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/reports/tests/test/classes/edu.curtin.app.OutputStrategyTest.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 122 lines from file: ./build/reports/tests/test/classes/edu.curtin.app.OutputStrategyTest.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: edu.curtin.app.OutputStrategyTest.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/reports/tests/test/classes/edu.curtin.app.IntegrationTest.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 112 lines from file: ./build/reports/tests/test/classes/edu.curtin.app.IntegrationTest.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: edu.curtin.app.IntegrationTest.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/reports/tests/test/classes/edu.curtin.app.CriteriaSetTest.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 96 lines from file: ./build/reports/tests/test/classes/edu.curtin.app.CriteriaSetTest.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: edu.curtin.app.CriteriaSetTest.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: classes
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/reports/tests/test/js
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/reports/tests/test/js/report.js
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 194 lines from file: ./build/reports/tests/test/js/report.js
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: report.js
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: js
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/reports/tests/test/packages
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/reports/tests/test/packages/edu.curtin.app.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 143 lines from file: ./build/reports/tests/test/packages/edu.curtin.app.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: edu.curtin.app.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: packages
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: test
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: tests
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./build/reports/pmd
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/reports/pmd/main.xml
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 3 lines from file: ./build/reports/pmd/main.xml
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: main.xml
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/reports/pmd/test.xml
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 3 lines from file: ./build/reports/pmd/test.xml
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: test.xml
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/reports/pmd/test.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 4 lines from file: ./build/reports/pmd/test.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: test.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./build/reports/pmd/main.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 4 lines from file: ./build/reports/pmd/main.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: main.html
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: pmd
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: reports
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: build
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./gradlew.bat
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 92 lines from file: ./gradlew.bat
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: gradlew.bat
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./settings.gradle
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 1 lines from file: ./settings.gradle
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: settings.gradle
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./app0.log
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 754 lines from file: ./app0.log
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: app0.log
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./src
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./src/test
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./src/test/java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./src/test/java/edu
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./src/test/java/edu/curtin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./src/test/java/edu/curtin/app
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./src/test/java/edu/curtin/app/ProjectNodeTest.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 39 lines from file: ./src/test/java/edu/curtin/app/ProjectNodeTest.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: ProjectNodeTest.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./src/test/java/edu/curtin/app/OutputStrategyTest.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 27 lines from file: ./src/test/java/edu/curtin/app/OutputStrategyTest.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: OutputStrategyTest.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./src/test/java/edu/curtin/app/IntegrationTest.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 20 lines from file: ./src/test/java/edu/curtin/app/IntegrationTest.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: IntegrationTest.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./src/test/java/edu/curtin/app/CriteriaSetTest.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 19 lines from file: ./src/test/java/edu/curtin/app/CriteriaSetTest.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: CriteriaSetTest.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./src/test/java/edu/curtin/app/AppFormExceptionTest.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 31 lines from file: ./src/test/java/edu/curtin/app/AppFormExceptionTest.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: AppFormExceptionTest.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: app
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: curtin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: edu
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: test
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./src/main
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./src/main/java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./src/main/java/edu
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./src/main/java/edu/curtin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing directory: ./src/main/java/edu/curtin/app
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./src/main/java/edu/curtin/app/OutputController.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 34 lines from file: ./src/main/java/edu/curtin/app/OutputController.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: OutputController.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./src/main/java/edu/curtin/app/CustomApp.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 9 lines from file: ./src/main/java/edu/curtin/app/CustomApp.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: CustomApp.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./src/main/java/edu/curtin/app/OutputStrategy.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 11 lines from file: ./src/main/java/edu/curtin/app/OutputStrategy.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: OutputStrategy.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./src/main/java/edu/curtin/app/Criterion.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 100 lines from file: ./src/main/java/edu/curtin/app/Criterion.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: Criterion.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./src/main/java/edu/curtin/app/FileNode.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 43 lines from file: ./src/main/java/edu/curtin/app/FileNode.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: FileNode.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./src/main/java/edu/curtin/app/CriteriaManager.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 41 lines from file: ./src/main/java/edu/curtin/app/CriteriaManager.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: CriteriaManager.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./src/main/java/edu/curtin/app/MenuHandler.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 42 lines from file: ./src/main/java/edu/curtin/app/MenuHandler.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: MenuHandler.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./src/main/java/edu/curtin/app/DirectoryNode.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 50 lines from file: ./src/main/java/edu/curtin/app/DirectoryNode.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: DirectoryNode.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./src/main/java/edu/curtin/app/ProjectNode.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 13 lines from file: ./src/main/java/edu/curtin/app/ProjectNode.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: ProjectNode.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./src/main/java/edu/curtin/app/ProjectNodeFactory.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 77 lines from file: ./src/main/java/edu/curtin/app/ProjectNodeFactory.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: ProjectNodeFactory.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./src/main/java/edu/curtin/app/AppFormException.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 15 lines from file: ./src/main/java/edu/curtin/app/AppFormException.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: AppFormException.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./src/main/java/edu/curtin/app/App.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 90 lines from file: ./src/main/java/edu/curtin/app/App.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: App.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./src/main/java/edu/curtin/app/LineCountStrategy.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 93 lines from file: ./src/main/java/edu/curtin/app/LineCountStrategy.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: LineCountStrategy.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./src/main/java/edu/curtin/app/LinePrintStrategy.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 46 lines from file: ./src/main/java/edu/curtin/app/LinePrintStrategy.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: LinePrintStrategy.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Processing file: ./src/main/java/edu/curtin/app/CriteriaSet.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Read 49 lines from file: ./src/main/java/edu/curtin/app/CriteriaSet.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created FileNode: CriteriaSet.java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: app
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: curtin
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: edu
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: java
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: main
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: src
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Created DirectoryNode: .
+Sep 08, 2025 6:19:10 PM edu.curtin.app.ProjectNodeFactory buildTree
+INFO: Finished building project tree for root: .
+Sep 08, 2025 6:19:22 PM edu.curtin.app.App run
+INFO: Output format set to: LinePrintStrategy

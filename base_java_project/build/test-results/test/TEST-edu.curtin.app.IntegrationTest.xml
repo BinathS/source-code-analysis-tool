@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="edu.curtin.app.IntegrationTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-09-08T12:48:45" hostname="Binaths-MacBook-Air.local" time="0.003">
+  <properties/>
+  <testcase name="testFullWorkflow()" classname="edu.curtin.app.IntegrationTest" time="0.003"/>
+  <system-out><![CDATA[=== Report Start ===
+?[36mroot:?[0m
+  file.txt: ?[32m1 lines?[0m
+root: ?[32m1 lines?[0m
+Total matching lines: ?[32m1?[0m
+=== Report End ===
+
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

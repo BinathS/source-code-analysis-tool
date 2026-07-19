@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="edu.curtin.app.ProjectNodeTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-09-08T12:48:45" hostname="Binaths-MacBook-Air.local" time="0.002">
+  <properties/>
+  <testcase name="testFileNodeEmptyLines()" classname="edu.curtin.app.ProjectNodeTest" time="0.0"/>
+  <testcase name="testTreeTraversal()" classname="edu.curtin.app.ProjectNodeTest" time="0.002"/>
+  <testcase name="testDirectoryNodeEmptyChildren()" classname="edu.curtin.app.ProjectNodeTest" time="0.0"/>
+  <system-out><![CDATA[=== Report Start ===
+?[36mroot:?[0m
+  file1.txt: ?[32m1 lines?[0m
+  file2.txt: 0 lines
+root: ?[32m1 lines?[0m
+Total matching lines: ?[32m1?[0m
+=== Report End ===
+
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
