@@ -4,7 +4,7 @@
 
 Source Code Analysis Tool is a Java application that scans a software project and searches files based on user-defined criteria.
 
-The application supports both text and regular expression searches, allowing users to generate reports showing either the number of matching lines or the matching content itself. It also demonstrates object-oriented software design using common design patterns. fileciteturn1file0L44-L90
+The application supports both text and regular expression searches, allowing users to generate reports showing either the number of matching lines or the matching content itself. It also demonstrates object-oriented software design using common design patterns.
 
 ## Features
 
